@@ -2,13 +2,13 @@
 ### 轻松翻墙，从聚缘阁开始！
 
 ***
-[动态网高速入口](http://568.mauruco.com.br/22) [无界网高速入口](http://568.mauruco.com.br/22)
+[动态网高速入口](http://568.mauruco.com.br/22)     [无界网高速入口](http://568.mauruco.com.br/2)
 
 ***
 ## 海外禁网
-[明慧网](http://568.mauruco.com.br/3)  [大纪元](http://568.mauruco.com.br/7/djy) [看中国](http://568.mauruco.com.br/11)
+[明慧网](http://568.mauruco.com.br/3)     [大纪元](http://568.mauruco.com.br/7/djy)    [看中国](http://568.mauruco.com.br/11)
 
-[新唐人](http://568.mauruco.com.br/5)  [退党网](http://568.mauruco.com.br/8)  [阿波罗](http://568.mauruco.com.br/13)
+[新唐人](http://568.mauruco.com.br/5)    [退党网](http://568.mauruco.com.br/8)   [阿波罗](http://568.mauruco.com.br/13)
 
 ## 聚缘阁视频
 [海外禁歌](http://bk4.bex.bz/t-22-27)  [九评共产党](http://bk4.bex.bz/t-22-1)  [风雨天地行](http://bk4.bex.bz/t-22-2)
