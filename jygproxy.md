@@ -17,6 +17,6 @@
 
 
 ***
-联系聚缘阁juyuange@gmail.com
+联系聚缘阁：juyuange@gmail.com
 
-本页固定网址https://git.io/jyg10
+本页固定网址：https://git.io/jyg10
