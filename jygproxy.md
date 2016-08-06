@@ -5,6 +5,8 @@
 ***
 [动态网高速入口](https://r32.fret.eu.org/22)     [无界网高速入口](https://r32.fret.eu.org/2)
 
+**[动态网](https://sj.wjyg.eu.org/52/dt)**
+
 ***
 ## 海外禁网
 [明慧网](https://r32.fret.eu.org/3)     [大纪元](https://r32.fret.eu.org/7/djy)    [看中国](https://r32.fret.eu.org/11)
