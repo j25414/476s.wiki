@@ -3,15 +3,15 @@
 
 [聚缘阁代理安卓版下载](https://r32.fret.eu.org/xiazai/j.apk)
 ***
-[动态网高速入口](https://r32.fret.eu.org/22)     [无界网高速入口](https://r32.fret.eu.org/2)
+[动态网高速入口](https://25j.da77.eu.org/22)     [无界网高速入口](https://r32.fret.eu.org/2)
 
 **[动态网](https://sj.wjyg.eu.org/52/dt)**
 
 ***
 ## 海外禁网
-[明慧网](https://r32.fret.eu.org/3)     [大纪元](https://r32.fret.eu.org/7/djy)    [看中国](https://r32.fret.eu.org/11)
+[明慧网](https://25j.da77.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](https://25j.da77.eu.org/11)
 
-[新唐人](https://r32.fret.eu.org/5)    [退党网](https://r32.fret.eu.org/8)   [阿波罗](https://r32.fret.eu.org/13)
+[新唐人](https://25j.da77.eu.org/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](https://25j.da77.eu.org/13)
 
 ## 聚缘阁视频
 [海外禁歌](http://bk4.bex.bz/t-22-27)  [九评共产党](http://bk4.bex.bz/t-22-1)  [风雨天地行](http://bk4.bex.bz/t-22-2)
