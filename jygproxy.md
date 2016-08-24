@@ -15,9 +15,9 @@
 
 [聚缘阁视频网](https://25j.da77.eu.org/tv)  [聚缘阁禁闻导航](https://25j.da77.eu.org/new)
 ## 聚缘阁视频
-[海外禁歌](http://bk4.bex.bz/t-22-27)  [九评共产党](http://bk4.bex.bz/t-22-1)  [风雨天地行](http://bk4.bex.bz/t-22-2)
+[海外禁歌](http://28v.jnew9.org/t-22-27)  [九评共产党](http://28v.jnew9.org/t-22-1)  [风雨天地行](http://28v.jnew9.org/t-22-2)
 
-[细语人生](http://bk4.bex.bz/t-22-4) [自焚是骗局](http://bk4.bex.bz/t-22-12)
+[细语人生](http://28v.jnew9.org/t-22-4) [自焚是骗局](http://28v.jnew9.org/t-22-12)
 
 
 ***
