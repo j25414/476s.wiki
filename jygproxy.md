@@ -1,19 +1,19 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://sj.da77.eu.org/xiazai/j.apk)
+[聚缘阁代理安卓版下载](http://sjdl.sat18.ru/xiazai/j.apk)
 ***
-[动态网高速入口](https://sj.da77.eu.org/22)     [无界网高速入口](https://sj.da77.eu.org/2)
+[动态网高速入口](http://sjdl.sat18.ru/22)     [无界网高速入口](http://sjdl.sat18.ru/2)
 
-**[动态网](https://sj.da77.eu.org/52/dt)**
+**[动态网](http://sjdl.sat18.ru/52/dt)**
 
 ***
 ## 海外禁网
-[明慧网](https://sj.425hao.eu.org/3)     [大纪元](https://sj.425hao.eu.org/7/djy)    [看中国](https://sj.da77.eu.org/11)
+[明慧网](https://sj.425hao.eu.org/3)     [大纪元](https://sj.425hao.eu.org/7/djy)    [看中国](http://sjdl.sat18.ru/11)
 
-[新唐人](https://sj.da77.eu.org/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](https://sj.da77.eu.org/13)
+[新唐人](http://sjdl.sat18.ru/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](http://sjdl.sat18.ru/13)
 
-[聚缘阁视频网](https://sj.da77.eu.org/tv)  [聚缘阁禁闻导航](https://sj.da77.eu.org/new/)
+[聚缘阁视频网](http://sjdl.sat18.ru/tv)  [聚缘阁禁闻导航](http://sjdl.sat18.ru/new/)
 ## 聚缘阁视频
 [海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
 
