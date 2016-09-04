@@ -9,7 +9,7 @@
 
 ***
 ## 海外禁网
-[明慧网](https://sj.425hao.eu.org/3)     [大纪元](https://sj.425hao.eu.org/7/djy)    [看中国](http://sjdl.sat18.ru/11)
+[明慧网](https://sj.425hao.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](http://sjdl.sat18.ru/11)
 
 [新唐人](http://sjdl.sat18.ru/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](http://sjdl.sat18.ru/13)
 
