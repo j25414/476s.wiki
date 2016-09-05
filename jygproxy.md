@@ -1,34 +1,34 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](http://sjdl.sat18.ru/xiazai/j.apk)
+[聚缘阁代理安卓版下载](https://gfr4.mk65.eu.orgru/xiazai/j.apk)
 ***
-[动态网高速入口](http://sjdl.sat18.ru/22)     [无界网高速入口](http://sjdl.sat18.ru/2)
+[动态网高速入口](https://gfr4.mk65.eu.orgru/22)     [无界网高速入口](https://gfr4.mk65.eu.orgru/2)
 
-**[动态网](http://sjdl.sat18.ru/52/dt)**
+**[动态网](https://gfr4.mk65.eu.orgru/52/dt)**
 
 ***
 ## 海外禁网
-[明慧网](https://sj.425hao.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](http://sjdl.sat18.ru/11)
+[明慧网](https://gfr4.mk65.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](https://gfr4.mk65.eu.orgru/11)
 
-[新唐人](http://sjdl.sat18.ru/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](http://sjdl.sat18.ru/13)
+[新唐人](https://gfr4.mk65.eu.orgru/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](https://gfr4.mk65.eu.orgru/13)
 
-[聚缘阁视频网](http://sjdl.sat18.ru/tv)  [聚缘阁禁闻导航](http://sjdl.sat18.ru/new/)
+[聚缘阁视频网](https://gfr4.mk65.eu.orgru/tv)  [聚缘阁禁闻导航](https://gfr4.mk65.eu.orgru/new/)
 ## 聚缘阁视频
 [海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
 
 [细语人生](http://d1z95n1nfuj7jl.cloudfront.net/t-22-4) [自焚是骗局](http://d1z95n1nfuj7jl.cloudfront.net/t-22-12)
 
 ##新唐人视频
-[今日点击](http://351.elibrary-sbcc.org/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[今日点击](http://ntd4.654k.net//0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
-[微视频](http://351.elibrary-sbcc.org/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
+[微视频](http://ntd4.654k.net//0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
 
-[中国禁闻](http://351.elibrary-sbcc.org/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[中国禁闻](http://ntd4.654k.net//0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
-[热点互动](http://351.elibrary-sbcc.org/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
+[热点互动](http://ntd4.654k.net//0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
 
-[老外看中国](http://351.elibrary-sbcc.org/0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
+[老外看中国](http://ntd4.654k.net//0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
 ***
 联系聚缘阁：juyuange@gmail.com
 
