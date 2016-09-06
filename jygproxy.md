@@ -1,19 +1,19 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://gfr4.mk65.eu.orgru/xiazai/j.apk)
+[聚缘阁代理安卓版下载](https://gfr4.mk65.eu.org/xiazai/j.apk)
 ***
-[动态网高速入口](https://gfr4.mk65.eu.orgru/22)     [无界网高速入口](https://gfr4.mk65.eu.orgru/2)
+[动态网高速入口](https://gfr4.mk65.eu.org/22)     [无界网高速入口](https://gfr4.mk65.eu.org/2)
 
-**[动态网](https://gfr4.mk65.eu.orgru/52/dt)**
+**[动态网](https://gfr4.mk65.eu.org/52/dt)**
 
 ***
 ## 海外禁网
-[明慧网](https://gfr4.mk65.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](https://gfr4.mk65.eu.orgru/11)
+[明慧网](https://gfr4.mk65.eu.org/3)     [大纪元](https://25j.da77.eu.org/7/djy)    [看中国](https://gfr4.mk65.eu.org/11)
 
-[新唐人](https://gfr4.mk65.eu.orgru/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](https://gfr4.mk65.eu.orgru/13)
+[新唐人](https://gfr4.mk65.eu.org/5)    [退党网](https://25j.da77.eu.org/8)   [阿波罗](https://gfr4.mk65.eu.org/13)
 
-[聚缘阁视频网](https://gfr4.mk65.eu.orgru/tv)  [聚缘阁禁闻导航](https://gfr4.mk65.eu.orgru/new/)
+[聚缘阁视频网](https://gfr4.mk65.eu.org/tv)  [聚缘阁禁闻导航](https://gfr4.mk65.eu.org/new/)
 ## 聚缘阁视频
 [海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
 
