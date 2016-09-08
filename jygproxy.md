@@ -13,7 +13,7 @@
 
 [新唐人](https://gfr4.mk65.eu.org/5)    [退党网](https://gfr4.mk65.eu.org/8)   [阿波罗](https://gfr4.mk65.eu.org/13)
 
-[聚缘阁视频网](https://gfr4.mk65.eu.org/tv)  [聚缘阁禁闻导航](https://gfr4.mk65.eu.org/new/)
+[聚缘阁视频网](https://jtv.bbs7.eu.org/tv/)  [聚缘阁禁闻导航](https://jtv.bbs7.eu.org/new/)
 ## 聚缘阁视频
 [海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
 
