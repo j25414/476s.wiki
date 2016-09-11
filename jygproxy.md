@@ -1,7 +1,7 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://gfr4.mk65.eu.org/xiazai/j.apk)
+[聚缘阁代理安卓版下载](https://gfr4.mk65.eu.org/xiazai/j.apk)  [聚缘阁代理安卓版下载地址二](https://s3-sa-east-1.amazonaws.com/jygtv/j.apk)
 ***
 [动态网高速入口](https://gfr4.mk65.eu.org/22)     [无界网高速入口](https://gfr4.mk65.eu.org/2)
 
