@@ -1,19 +1,19 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://r46d.pers.eu.org/xiazai/j.apk) | [聚缘阁代理安卓版下载地址二](https://s3-sa-east-1.amazonaws.com/jygtv/j.apk)
+[聚缘阁代理安卓版下载](https://56yy.fkdd.eu.org/xiazai/j.apk) | [聚缘阁代理安卓版下载地址二](https://s3-sa-east-1.amazonaws.com/jygtv/j.apk)
 ***
-[动态网高速入口](https://r46d.pers.eu.org/22)     [无界网高速入口](https://r46d.pers.eu.org/2)
+[动态网高速入口](https://56yy.fkdd.eu.org/22)     [无界网高速入口](https://56yy.fkdd.eu.org/2)
 
-**[动态网](https://r46d.pers.eu.org/52/dt)**
+**[动态网](https://56yy.fkdd.eu.org/52/dt)**
 
 ***
 ## 海外禁网
-[明慧网](https://r46d.pers.eu.org/3)     [大纪元](https://r46d.pers.eu.org/7/djy)    [看中国](https://r46d.pers.eu.org/11)
+[明慧网](https://56yy.fkdd.eu.org/3)     [大纪元](https://56yy.fkdd.eu.org/7/djy)    [看中国](https://56yy.fkdd.eu.org/11)
 
-[新唐人](https://r46d.pers.eu.org/5)    [退党网](https://r46d.pers.eu.org/8)   [阿波罗](https://r46d.pers.eu.org/13)
+[新唐人](https://56yy.fkdd.eu.org/5)    [退党网](https://56yy.fkdd.eu.org/8)   [阿波罗](https://56yy.fkdd.eu.org/13)
 
-[聚缘阁视频网](https://jtv.bbs7.eu.org/tv/)  [聚缘阁禁闻导航](https://jtv.bbs7.eu.org/new/)
+[聚缘阁视频网](https://56yy.fkdd.eu.org/tv/)  [聚缘阁禁闻导航](https://56yy.fkdd.eu.org/new/)
 ## 聚缘阁视频
 [海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
 
