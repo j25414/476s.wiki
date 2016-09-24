@@ -15,9 +15,9 @@
 
 [聚缘阁视频网](http://g55t.jnew9.org/tv/)  [聚缘阁禁闻导航](http://g55t.jnew9.org/new/)
 ## 聚缘阁视频
-[海外禁歌](http://d1z95n1nfuj7jl.cloudfront.net/t-22-27)  [九评共产党](http://d1z95n1nfuj7jl.cloudfront.net/t-22-1)  [风雨天地行](http://d1z95n1nfuj7jl.cloudfront.net/t-22-2)
+[海外禁歌](http://cr4.jnew9.org/t-22-27)  [九评共产党](http://cr4.jnew9.org/t-22-1)  [风雨天地行](http://cr4.jnew9.org/t-22-2)
 
-[细语人生](http://d1z95n1nfuj7jl.cloudfront.net/t-22-4) [自焚是骗局](http://d1z95n1nfuj7jl.cloudfront.net/t-22-12)
+[细语人生](http://cr4.jnew9.org/t-22-4) [自焚是骗局](http://cr4.jnew9.org/t-22-12)
 
 ##新唐人视频
 [今日点击](http://g55t.jnew9.org/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
