@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://wqs.tdx8.eu.org/22)     [无界网高速入口](https://wqs.tdx8.eu.org/2)
 
-**[动态网](https://wqs.tdx8.eu.org/52/dt)**
+**[动态网](http://cs.j9987.com/52/dt)**
 
 ***
 ## 海外禁网
