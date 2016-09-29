@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://d3ehfr05b9jvsz.cloudfront.net/22)     [无界网高速入口](https://d3ehfr05b9jvsz.cloudfront.net/2)
 
-**[动态网](https://xs3.accb.eu.org/52/dt)**
+**[动态网随机入口](http://shuiji.oex.nu/jw/0)**
 
 ***
 ## 海外禁网
