@@ -1,7 +1,7 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://f3t.fwke.eu.org/xiazai/j.apk)
+# 本页固定网址：https://git.io/jyg10
 ***
 [动态网高速入口](https://x.co/jygproxy)    
 
@@ -11,4 +11,4 @@
 ***
 联系聚缘阁：juyuange@gmail.com
 
-本页固定网址：https://git.io/jyg10
+
