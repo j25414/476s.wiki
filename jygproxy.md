@@ -3,7 +3,7 @@
 
 # 本页固定网址：https://git.io/jyg10
 ***
-[动态网高速入口](https://x.co/jygproxy)    
+[动态网高速入口](https://dle7aob8c1opb.cloudfront.net/jw/0)    
 
  [动态网随机入口](http://sj.oex.nu/jw/0)
 
