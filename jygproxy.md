@@ -2,11 +2,13 @@
 ### 轻松翻墙，从聚缘阁开始！
 
 # 本页固定网址：https://git.io/jyg10
+
+**打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 
  [动态网随机入口](http://sj.oex.nu/jw/0)
 
- [聚缘阁入口](https://x.co/jyghao)
+ [聚缘阁入口](http://d1olt110w5ldh7.cloudfront.net)
 ***
 联系聚缘阁：juyuange@gmail.com
 
