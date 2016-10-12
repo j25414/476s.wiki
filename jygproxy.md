@@ -12,7 +12,10 @@
 
  [退党网随机入口](http://sj.oex.nu/jw/8)
 
- [聚缘阁入口](http://d1olt110w5ldh7.cloudfront.net)
+ [聚缘阁代理](http://sj.oex.nu/ip)
+
+ [聚缘阁禁闻导航](http://sj.oex.nu/new)
+
 [聚缘阁入口](http://d1olt110w5ldh7.cloudfront.net)
 ***
 联系聚缘阁：juyuange@gmail.com
