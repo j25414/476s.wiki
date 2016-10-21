@@ -16,7 +16,7 @@
 
  [聚缘阁禁闻导航](http://sj.oex.nu/new)
 
-[聚缘阁入口](http://d1vu4zkomzfzad.cloudfront.net)
+[聚缘阁入口](http://h3.sw3.cleansite.biz)
 ***
 联系聚缘阁：juyuange@gmail.com
 
