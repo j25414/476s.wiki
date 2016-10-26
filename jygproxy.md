@@ -6,13 +6,13 @@
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 
- [动态网随机入口](https://sjh.adcc.eu.org/jw/0)
+ [动态网随机入口](http:///f8.oex.nu/jw/0)
 
  [动态网随机入口](http://f8.oex.nu/858)
 
- [无界网随机入口](https://sjh.adcc.eu.org/jw/2)
+ [无界网随机入口](http:///f8.oex.nu/jw/2)
 
- [退党网随机入口](https://sjh.adcc.eu.org/jw/8)
+ [退党网随机入口](http:///f8.oex.nu/jw/8)
 
  [聚缘阁代理](http://f8.oex.nu/ip)
 
