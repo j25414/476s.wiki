@@ -6,7 +6,7 @@
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 
- [动态网随机入口](http:///f8.oex.nu/jw/0)
+ [动态网随机入口](http://f8.oex.nu/jw/0)
 
  [动态网随机入口](http://f8.oex.nu/858)
 
@@ -18,7 +18,7 @@
 
  [聚缘阁禁闻导航](http://f8.oex.nu/new)
 
-[聚缘阁入口](http://h3.sw3.cleansite.biz)
+[聚缘阁入口](http://b1.sw3.cleansite.biz)
 ***
 联系聚缘阁：juyuange@gmail.com
 
