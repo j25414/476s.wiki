@@ -16,7 +16,7 @@
 
  [聚缘阁代理](http://f8.oex.nu/ip)
 
- [聚缘阁禁闻导航](http://f8.oex.nu/new)
+ [聚缘阁禁闻导航](http://f8.oex.nu/16)
 
 [聚缘阁入口](http://jr5.rr4.ygto.com)
 ***
