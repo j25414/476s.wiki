@@ -6,17 +6,17 @@
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 
- [动态网随机入口](http://f8.oex.nu/jw/0)
+ [动态网随机入口](http://l98.oex.nu/jw/0)
 
- [动态网随机入口](http://f8.oex.nu/858)
+ [动态网随机入口](http://l98.oex.nu/858)
 
- [无界网随机入口](http:///f8.oex.nu/jw/2)
+ [无界网随机入口](http:///l98.oex.nu/jw/2)
 
- [退党网随机入口](http:///f8.oex.nu/jw/8)
+ [退党网随机入口](http:///l98.oex.nu/jw/8)
 
- [聚缘阁代理](http://f8.oex.nu/ip)
+ [聚缘阁代理](http://l98.oex.nu/ip)
 
- [聚缘阁禁闻导航](http://f8.oex.nu/16)
+ [聚缘阁禁闻导航](http://l98.oex.nu/16)
 
 [聚缘阁入口](http://jr5.rr4.ygto.com)
 ***
