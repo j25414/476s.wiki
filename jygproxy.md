@@ -14,11 +14,7 @@
 
  [退党网随机入口](http:///vvv3.oex.nu/jw/8)
 
- [聚缘阁代理](http://vvv3.oex.nu/ip)
 
- [聚缘阁禁闻导航](http://vvv3.oex.nu/16)
-
-[聚缘阁入口](http://jr5.rr4.ygto.com)
 ***
 联系聚缘阁：juyuange@gmail.com
 
