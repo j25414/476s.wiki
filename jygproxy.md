@@ -10,9 +10,9 @@
 
  [动态网随机入口](http://vvv3.oex.nu/858)
 
- [无界网随机入口](http:///vvv3.oex.nu/jw/2)
+ [无界网随机入口](http://vvv3.oex.nu/jw/2)
 
- [退党网随机入口](http:///vvv3.oex.nu/jw/8)
+ [退党网随机入口](http://vvv3.oex.nu/jw/8)
 
 
 ***
