@@ -6,13 +6,15 @@
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 
- [动态网随机入口](http://vvv3.oex.nu/jw/0)
+ [动态网入口](http://vvv3.oex.nu/jw/0)
 
- [动态网随机入口](http://vvv3.oex.nu/858)
+ [动态网入口](https://gsj.2256.eu.org/368)
 
- [无界网随机入口](http://vvv3.oex.nu/jw/2)
+ [无界网入口](https://gsj.2256.eu.org/2)
 
- [退党网随机入口](http://vvv3.oex.nu/jw/8)
+ [退党网入口](https://gsj.2256.eu.org/8)
+
+ [聚缘阁入口](http://jr5.rr4.ygto.com)
 
 
 ***
