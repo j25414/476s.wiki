@@ -8,7 +8,7 @@
 ## 加密代理
 [聚缘阁禁闻导航](https://bs3.tdx8.eu.org/)  
 
-[动态网入口](http://vvv3.oex.nu/jw/0)      [动态网入口](https://gsj.2256.eu.org/368)
+[动态网入口](http://6r3.j9987.com/257)      [动态网入口](https://gsj.2256.eu.org/368)
 
 [无界网入口](https://gsj.2256.eu.org/2)    [无界网入口](http://6r3.j9987.com/2)
 ## 赶快三退
