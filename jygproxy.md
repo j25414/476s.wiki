@@ -19,9 +19,9 @@
 ## 新闻网站
  [明慧网](http://6r3.j9987.com/3)     |  [大纪元](http://6r3.j9987.com/7)
  
-[看中国](http://6r3.j9987.com/11)               [新唐人](http://6r3.j9987.com/5)
+[看中国](http://6r3.j9987.com/11)      |         [新唐人](http://6r3.j9987.com/5)
 
 
-联系聚缘阁：juyuange@gmail.com
+**索取更多网址请给聚缘阁来信：juyuange@gmail.com**
 
 
