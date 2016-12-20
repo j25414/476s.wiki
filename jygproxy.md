@@ -11,8 +11,7 @@
 
 [无界网入口](https://gsj.2256.eu.org/2)  |  [无界网入口](http://6r3.j9987.com/2)
 
-[聚缘阁禁闻导航](https://gw1.tmall.eu.org/) | [聚缘阁禁闻导航](https://new2.2256.eu.org/)  
-[聚缘阁禁闻导航](https://new1.2256.eu.org/) | [聚缘阁禁闻导航](https://n332.tmall.eu.org/)  
+[聚缘阁禁闻导航](https://ve4.tmall.eu.org/) | [聚缘阁禁闻导航](https://new2.2256.eu.org/)  
 ## 赶快三退
 [退党网一](https://gsj.2256.eu.org/8)   [退党网二](http://6r3.j9987.com/8)
 
