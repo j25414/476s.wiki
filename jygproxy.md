@@ -7,7 +7,7 @@
 *** 
 ## 加密代理
 
-[动态网入口](http://6r3.j9987.com/257)   |   [动态网入口](https://gsj.2256.eu.org/368)
+[动态网入口](http://6r3.j9987.com/256/com)   |   [动态网入口](https://gsj.2256.eu.org/368)|   [动态网入口](https://tz88.tv99.eu.org/123/hao)
 
 [无界网入口](https://gsj.2256.eu.org/2)  |  [无界网入口](http://6r3.j9987.com/2)
 
