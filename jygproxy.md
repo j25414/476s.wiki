@@ -1,7 +1,7 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-# 本页固定网址：https://git.io/jyg10
+# 本页最新，好记网址s:http://x.co/abc88    https://x.co/abc88
 
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
