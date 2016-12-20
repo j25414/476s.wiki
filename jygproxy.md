@@ -23,4 +23,4 @@
 
 **索取更多网址请给聚缘阁来信：juyuange@gmail.com**
 
-[[my internal link|internal-ref]]http://ip.j9987.com/ip internal-ref。
+[[my internal https://t7z.uc66.eu.org/368|internal-ref]]
