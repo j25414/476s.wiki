@@ -10,7 +10,7 @@
 
 [无界网入口](https://t7z.uc66.eu.org/2/bbs)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
-[聚缘阁禁闻导航](https://8u6.uc66.eu.org/) | [聚缘阁禁闻导航](https://sd2s.sdee.eu.org/)  
+[聚缘阁禁闻导航](https://jn66.uc66.eu.org/) | [聚缘阁禁闻导航](https://sd2s.sdee.eu.org/)  
 ## 赶快三退
 [退党网一](https://tz88.tv99.eu.org/8/santui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
 
