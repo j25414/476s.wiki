@@ -6,7 +6,7 @@
 *** 
 ## 加密代理
 
-[动态网入口](http://6r3.j9987.com/256/com)   |   [动态网入口](https://t7z.uc66.eu.org/368)|   [动态网入口](https://tz88.tv99.eu.org/123/hao)
+[动态网入口](http://6r3.j9987.com/256/com)   |   [动态网入口](https://t7z.uc66.eu.org/368)|   [动态网入口](https://tz88.tv99.eu.org/19923/ho)
 
 [无界网入口](https://t7z.uc66.eu.org/2/bbs)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
