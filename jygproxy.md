@@ -6,9 +6,9 @@
 *** 
 ## 加密代理
 
-[动态网入口](https://t7z.uc66.eu.org/368)|   [动态网入口](https://tz88.tv99.eu.org/19923/ho)
+[动态网入口](https://tz.win7.eu.org/324)|   [动态网入口](https://tz88.tv99.eu.org/19923/ho)
 
-[无界网入口](https://t7z.uc66.eu.org/2/bbs)  |  [无界网入口](http://6r3.j9987.com/2/253)
+[无界网入口](https://tz.win7.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
 [聚缘阁禁闻导航](https://321a.5525.eu.org/) | [聚缘阁禁闻导航](https://321a.tui8.eu.org/)  
 ## 赶快三退
@@ -16,9 +16,9 @@
 
 ***
 ## 新闻网站
- [明慧网](http://6r3.j9987.com/3/mige)     |  [大纪元](http://6r3.j9987.com/7/d6ji) |  [大纪元](https://tz88.tv99.eu.org/7/de)
+ [明慧网](https://tz.win7.eu.org/3/mh)     |  [大纪元](http://6r3.j9987.com/7/d6ji) |  [大纪元](https://tz.win7.eu.org/7/djy)
  
-[看中国](http://6r3.j9987.com/11/eww)      |         [新唐人](http://6r3.j9987.com/5/66) |  [阿波罗](http://6r3.j9987.com/13/aboluo.com)    |  [中国观察](http://6r3.j9987.com/asp?=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
+[看中国](https://tz.win7.eu.org/11/kk)      |         [新唐人](https://tz.win7.eu.org/5/656) |  [阿波罗](https://tz.win7.eu.org/13/aboluo.com)    |  [中国观察](https://tz.win7.eu.org/asp?=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
 
 
 **索取更多网址请给聚缘阁来信：juyuange@gmail.com**
