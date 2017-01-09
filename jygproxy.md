@@ -6,13 +6,13 @@
 *** 
 ## 加密代理
 
-[动态网入口](https://tz.win7.eu.org/324)|   [动态网入口](https://tz88.tv99.eu.org/19923/ho)
+[动态网入口](https://tz.win7.eu.org/324)|   [动态网入口](https://21mm.5525.eu.org/55/e)
 
 [无界网入口](https://tz.win7.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
 [聚缘阁禁闻导航](https://new9.sdee.eu.org/) | [聚缘阁禁闻导航](https://jn88.9947.eu.org/)  
 ## 赶快三退
-[退党网一](https://tz88.tv99.eu.org/8/sa6ntui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
+[退党网一](https://21mm.5525.eu.org/8/tui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
 
 ***
 ## 新闻网站
