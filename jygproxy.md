@@ -16,7 +16,7 @@
 
 ***
 ## 新闻网站
- [明慧网](https://tz.win7.eu.org/3/mh)     |  [大纪元](http://6r3.j9987.com/7/d6ji) |  [禁书网](https://tz.win7.eu.org/16/)
+ [明慧网](https://tz.win7.eu.org/3/mh)     |  [大纪元](http://6r3.j9987.com/7/d6ji) |  [禁闻网-禁书网](https://tz.win7.eu.org/16/)
  
 [看中国](https://tz.win7.eu.org/11/kk)      |         [新唐人](https://tz.win7.eu.org/5/656) |  [阿波罗](https://tz.win7.eu.org/13/aboluo.com)    |  [中国观察](https://tz.win7.eu.org/asp?=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
 
