@@ -10,7 +10,7 @@
 
 [无界网入口](https://tz.win7.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
-[聚缘阁禁闻导航](https://jn77.bbs7.eu.org/) | [聚缘阁禁闻导航](https://new8.99kk.eu.org/)  
+[聚缘阁禁闻导航](https://43ee.tmall.eu.org/) | [聚缘阁禁闻导航](https://new8.99kk.eu.org/)  
 ## 赶快三退
 [退党网一](https://21mm.5525.eu.org/8/tui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
 
