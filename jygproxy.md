@@ -1,6 +1,6 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
- 【公告】聚缘阁代理安卓版有新版本了2017/1/21[点击下载](http://1w3.uc66.eu.org/xiazai/jyg2017.apk)
+ 【公告】聚缘阁代理安卓版有新版本了2017/1/21[点击下载](https://1w3.uc66.eu.org/xiazai/jyg2017.apk)
 
 **打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
