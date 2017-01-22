@@ -1,8 +1,9 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
  【公告】聚缘阁代理安卓版有新版本了2017/1/21[点击下载](https://1w3.uc66.eu.org/xiazai/jyg2017.apk)
+更新了聚缘阁禁闻导航网址
 
-**打不开网址，请刷新一下。发现有效网址，请收藏备用或者推广给需要的朋友使用。**
+**发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
 ## 加密代理
 
@@ -10,7 +11,7 @@
 
 [无界网入口](https://tz.win7.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
-[聚缘阁禁闻导航](https://43ee.tmall.eu.org/) | [聚缘阁禁闻导航](https://new8.99kk.eu.org/) | [聚缘阁](http://1e3.e99.onmypc.org/)   
+[聚缘阁禁闻导航](https://new8.bwd8.eu.org/) | [聚缘阁禁闻导航](https://new9.da77.eu.org/) | [聚缘阁](http://1e3.e99.onmypc.org/)   
 ## 赶快三退
 [退党网一](https://21mm.5525.eu.org/8/tui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
 
