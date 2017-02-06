@@ -8,7 +8,7 @@
 *** 
 ## 加密代理
 
-[动态网入口](http://t66e.j99.onmypc.org/36/a)|   [动态网入口](https://21mm.5525.eu.org/55/e)
+[动态网入口](https://21mm.5525.eu.org/665/a)|   [动态网入口](https://21mm.5525.eu.org/55/e)
 
 [无界网入口](https://tz.win7.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
@@ -18,7 +18,7 @@
 
 ***
 ## 新闻网站
- [明慧网](https://tz.win7.eu.org/3/mh)     |  [大纪元](http://t66e.j99.onmypc.org/7/ji) |  [禁闻-禁书网](https://tz.win7.eu.org/16/) |[希望之星](https://tz.win7.eu.org/9/xiwang) 
+ [明慧网](https://tz.win7.eu.org/3/mh)     |  [大纪元](https://21mm.5525.eu.org/7/ji) |  [禁闻-禁书网](https://tz.win7.eu.org/16/) |[希望之星](https://tz.win7.eu.org/9/xiwang) 
  
 [看中国](https://tz.win7.eu.org/11/kk)      |[新唐人](https://tz.win7.eu.org/5/656) |  [阿波罗](https://tz.win7.eu.org/13/aboluo.com)    |  [中国观察](https://tz.win7.eu.org/asp?=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
 
