@@ -16,7 +16,7 @@
 
 [无界网入口](https://21mm.5525.eu.org/2/wj)  |  [无界网入口](http://6r3.j9987.com/2/253)
 
-[聚缘阁禁闻导航](https://n227.bwd8.eu.org/) | [聚缘阁禁闻导航](https://n227.bwd8.eu.org/) | [聚缘阁](http://1e3.e99.onmypc.org/)   
+[聚缘阁禁闻导航](https://59mm.ct35.eu.org/) | [聚缘阁禁闻导航](http://new8.fkdd.eu.org/) | [聚缘阁](http://1e3.e99.onmypc.org/)   
 ## 赶快三退
 [退党网一](https://21mm.5525.eu.org/8/tui)|   [退党网二](http://6r3.j9987.com/8/baidu.com)
 
