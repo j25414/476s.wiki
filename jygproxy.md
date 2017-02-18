@@ -24,8 +24,6 @@
  
 [看中国](https://21mm.5525.eu.org/11/kk)      |[新唐人](https://21mm.5525.eu.org/5/654) |  [阿波罗](https://21mm.5525.eu.org/13/aboluo.com)    |  [中国观察](https://21mm.5525.eu.org/asp?=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
 
-
-**索取更多网址请给聚缘阁来信：juyuange@gmail.com**
 ## 本页网址：https://x.co/jyg8
 ## 本页网址：https://github.com/juyuange9/55
 
