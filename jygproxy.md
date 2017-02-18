@@ -6,7 +6,7 @@
 
 [备份下载](https://jdao.g888.eu.org/xiazai/jyg217.apk)
 
-本页好记网址：https://x.co/juyuange  建议自制缩址访问或推广。
+## 本页好记网址：https://x.co/juyuange  建议自制缩址访问或推广。
 
 **发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 *** 
