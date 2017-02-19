@@ -1,4 +1,5 @@
 ![](https://raw.githubusercontent.com/juyuange9/jygtv6/master/jyg.jpg)
+![](https://raw.githubusercontent.com/juyuange9/jygtv6/master/150.png)
 ### 轻松翻墙，从聚缘阁开始！
  【公告】聚缘阁代理安卓版有新版本了2017/2/17
 
