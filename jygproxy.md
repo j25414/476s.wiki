@@ -13,7 +13,7 @@
 
 [聚缘阁禁闻导航](https://59mm.ct35.eu.org/) | [聚缘阁禁闻导航](https://new8.fkdd.eu.org/) | [聚缘阁](https://68j.fa99.eu.org/)   
 ## 赶快三退
-[退党网一](https://21mm.5525.eu.org/8/tui)
+[退党网一](https://21mm.5525.eu.org/8/tui)|[退党网一](https://68j.fa99.eu.org/t-1-3)
 
 ***
 ## 新闻网站
