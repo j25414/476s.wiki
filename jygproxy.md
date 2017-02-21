@@ -11,7 +11,7 @@
 
 [动态网入口](https://21mm.5525.eu.org/665/a)|  [无界网入口](https://21mm.5525.eu.org/2/wj)  |  
 
-[聚缘阁禁闻导航](https://e1.cs3.xxuz.com/) | [聚缘阁禁闻导航](https://e2.cs3.xxuz.com/) | [聚缘阁](https://68j.fa99.eu.org/)   
+[聚缘阁禁闻导航](https://e1.cs3.xxuz.com/) | [聚缘阁禁闻导航](https://dao1.home.cleansite.info//) | [聚缘阁](https://68j.fa99.eu.org/)   
 ## 赶快三退
 [退党网一](https://21mm.5525.eu.org/8/tui)|[退党网一](https://68j.fa99.eu.org/t-1-3)
 
