@@ -13,7 +13,7 @@
 
 [聚缘阁禁闻导航](https://e1.cs3.xxuz.com/) | [聚缘阁禁闻导航](https://dao1.home.cleansite.info//) | [聚缘阁](https://68j.fa99.eu.org/)   
 ## 赶快三退
-[退党网一](https://t8.jyg3.eu.org/8/tui)|[退党网一](https://68j.fa99.eu.org/t-1-3)
+[退党网一](https://t8.jyg3.eu.org/8/tui)|[退党网一](https://e23e.jyg9.eu.org/t-1-3)
 
 ***
 ## 新闻网站
