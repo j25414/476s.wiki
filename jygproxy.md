@@ -11,7 +11,7 @@
 
 [动态网入口](https://t87.sd99.eu.org/68/ca)|  [无界网入口](https://t87.sd99.eu.org/2/tw)  |  
 
-[聚缘阁禁闻导航](https://dh9a.mytg.eu.org/) | [聚缘阁禁闻导航](https://dao2.home.cleansite.info/) | [聚缘阁](https://68j.fa99.eu.org/)   
+[聚缘阁禁闻导航](https://dh9a.mytg.eu.org/) | [聚缘阁禁闻导航](https://dao4.home.cleansite.info/) | [聚缘阁](https://68j.fa99.eu.org/)   
 ## 赶快三退
 [退党网一](https://t87.sd99.eu.org/8/tui)|[退党网一](https://e23e.jyg9.eu.org/t-1-3)
 
