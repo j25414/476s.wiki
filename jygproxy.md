@@ -15,8 +15,7 @@ http网址打不开可以改为https访问
 
 [聚缘阁禁闻导航](https://t556.332k.tk/) | [聚缘阁禁闻导航](https://ggt5.my88.cf/) | [聚缘阁](https://68j.fa99.eu.org/)   
 ## 赶快三退
-[退党网一](https://t87.sd99.eu.org/8/tui)|[退党网一](https://e23e.jyg9.eu.org/t-1-3)
-
+[退党网一](https://t87.sd99.eu.org/8/tui)|
 ***
 ## 新闻网站
  [明慧网](https://t87.sd99.eu.org/3/44)     |  [大纪元](https://t87.sd99.eu.org/7/69) |  [禁闻-禁书网](https://t87.sd99.eu.org/136/) |[希望之星](https://t87.sd99.eu.org/9/74) 
