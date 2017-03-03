@@ -18,7 +18,7 @@ http网址打不开可以改为https访问
 [退党网一](http://t8.ser8.us/8/tui)|[退党网一](http://r53.ngg4.info/t-1-3)
 ***
 ## 新闻网站
- [明慧网](http://t8.ser8.us/3/44)     |  [大纪元](http://t8.ser8.us/7/69) |  [禁闻-禁书网](http://t8.ser8.us/136/) |[希望之星](http://t8.ser8.us/9/74) 
+ [明慧网](http://t8.ser8.us/3/44)     |  [大纪元](http://t8.ser8.us/7/djy) |  [禁闻-禁书网](http://t8.ser8.us/16/) |[希望之星](http://t8.ser8.us/9/74) 
  
 [看中国](http://t8.ser8.us/11/kk)      |[新唐人](http://t8.ser8.us/5/654) |  [阿波罗](http://t8.ser8.us/13/aboluo.com)    |  [中国观察](http://t8.ser8.us/e=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)
 ***
