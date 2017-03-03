@@ -13,7 +13,7 @@ http网址打不开可以改为https访问
 
 [动态网入口](http://t8.ser8.us/69337/)|  [无界网入口](http://t8.ser8.us/2/124)  |  
 
-[聚缘阁禁闻导航](https://t556.332k.tk/) | [聚缘阁禁闻导航](https://ggt5.my88.cf/) | [聚缘阁](https://68j.fa99.eu.org/)   
+[聚缘阁禁闻导航](https://t556.332k.tk/) | [聚缘阁禁闻导航](https://ggt5.my88.cf/) | [聚缘阁](http://r13.ngg4.info/)   
 ## 赶快三退
 [退党网一](http://t8.ser8.us/8/tui)|
 ***
