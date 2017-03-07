@@ -11,11 +11,11 @@ http网址打不开可以改为https访问
 *** 
 ## 加密代理
 
-[动态网入口](http://t8.ser8.us/jw/0)| 
+[动态网入口](http://t8.ser8.us/693/47)| 
 
  [无界网入口](http://t8.ser8.us/2/124)  |  
 
-[聚缘阁禁闻导航](https://jyg9.88hk.ml/) | [聚缘阁禁闻导航](https://hao123.br55.tk/) | [聚缘阁](http://r13.ngg4.info/)   
+[聚缘阁禁闻导航](https://jyg9.88hk.ml/) | [聚缘阁禁闻导航](https://hao123.br55.tk/) | [聚缘阁](https://r13.ngg4.info/)   
 ## 赶快三退
 [退党网一](http://t8.ser8.us/8/t9)|[退党网一](http://r53.ngg4.info/t-1-3)
 ***
