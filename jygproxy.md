@@ -15,9 +15,9 @@ http网址打不开可以改为https访问
 
  [无界网入口](http://t8.ser8.us/2/124)  |  
 
-[聚缘阁禁闻导航](https://t556.332k.tk/) | [聚缘阁禁闻导航](https://ggt5.my88.cf/) | [聚缘阁](http://r13.ngg4.info/)   
+[聚缘阁禁闻导航](https://jyg9.88hk.ml/) | [聚缘阁禁闻导航](https://ggt5.my88.cf/) | [聚缘阁](http://r13.ngg4.info/)   
 ## 赶快三退
-[退党网一](http://t8.ser8.us/8/tui)|[退党网一](http://r53.ngg4.info/t-1-3)
+[退党网一](http://t8.ser8.us/8/t9)|[退党网一](http://r53.ngg4.info/t-1-3)
 ***
 ## 新闻网站
  [明慧网](http://t8.ser8.us/3/44)     |  [大纪元](http://t8.ser8.us/7/djy) |  [禁闻-禁书网](http://t8.ser8.us/16/) |[希望之星](http://t8.ser8.us/9/74) 
