@@ -17,7 +17,7 @@ http网址打不开可以改为https访问
 
 
 ## 赶快三退
-[退党网一](http://t8.ser8.us/8/t9)|[退党网一](https://r53.ngg4.info/t-1-3)
+[退党网一](http://t8.ser8.us/8/t9)|[退党网一](http://re34.ngg4.info/t-1-3)
 ***
 ## 新闻网站
  [明慧网](http://t8.ser8.us/3/44)     |  [大纪元](http://t8.ser8.us/7/djy) |  [禁闻-禁书网](http://t8.ser8.us/16/) |[希望之星](http://t8.ser8.us/9/74) 
