@@ -3,7 +3,7 @@
 ### 轻松翻墙，从聚缘阁开始！
  【公告】聚缘阁代理安卓版有新版本了2017/2/17
 
-[官方下载](https://github.com/juyuange/jygtv6/raw/master/j.apk)|[备份下载](https://jdao.g888.eu.org/xiazai/jyg217.apk)
+[点击下载](https://github.com/juyuange/jygtv6/raw/master/j.apk)|
 
 **发现有效网址，请收藏备用或者推广给需要的朋友使用。**
 
