@@ -11,7 +11,7 @@ http网址打不开可以改为https访问
 *** 
 ## 加密代理
 
-[动态网入口](http://x.co/jygbbs)| 
+[动态网入口](https://x.co/jygbbs)| 
 
  [三退入口](https://x.co/jyghao)  |  
 
