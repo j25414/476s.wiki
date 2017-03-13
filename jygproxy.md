@@ -11,9 +11,9 @@ http网址打不开可以改为https访问
 *** 
 ## 加密代理
 
-[动态网入口](http://fw2.jdao.tk/63/dong)| 
+[动态网入口](http://x.co/jygbbs)| 
 
- [无界网入口](http://fw2.jdao.tk/2/144)  |  
+ [三退入口](http://fw2.jdao.tk/2/8)  |  
 
 
 
