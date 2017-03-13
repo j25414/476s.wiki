@@ -13,7 +13,7 @@ http网址打不开可以改为https访问
 
 [动态网入口](http://x.co/jygbbs)| 
 
- [三退入口](http://fw2.jdao.tk/2/8)  |  
+ [三退入口](https://x.co/jyghao)  |  
 
 
 
