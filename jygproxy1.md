@@ -5,12 +5,12 @@
 *** 
 ## 加密代理
 
-[动态网入口](http://t8.ser8.us/65887)|
+[动态网入口](http://fw2.jdao.tk/4587)|
 
-[动态网入口](http://fw2.jdao.tk/4787)|
+[动态网入口](http://fw2.jdao.tk/4657)|
  
 
- [三退入口](http://fw2.jdao.tk/8/65)  |  
+ [三退入口](http://fw2.jdao.tk/8/622)  |  
 
 
 
