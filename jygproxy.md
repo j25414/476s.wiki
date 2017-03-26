@@ -12,7 +12,7 @@
 
 [翻墙入口](https://ee33.jdao.tk/624)
 
-[翻墙入口](https://ee33.jdao.tk/8/354)
+[三退入口](https://ee33.jdao.tk/8/354)
 
 本网页已经被uc屏障，如果想手机uc上使用代理，请登录以下入口
 [UC可以使用入口](https://x.co/hao368)
