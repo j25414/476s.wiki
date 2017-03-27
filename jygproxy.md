@@ -19,7 +19,7 @@
 [三退SSL入口](https://sj.88hk.ml/8/22)
 
 本网页已经被uc屏障，如果想手机uc上使用代理，请登录以下入口
-[UC可以使用入口](https://x.co/hao368)
+[UC可以使用入口](https://x.co/hao369)
 
 
 本站固定域名https://git.io/jyg10
