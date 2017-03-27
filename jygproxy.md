@@ -18,8 +18,10 @@
 
 [三退SSL入口](https://sj.88hk.ml/8/22)
 
-本网页已经被uc屏障，如果想手机uc上使用代理，请登录以下入口
-[UC可以使用入口](https://x.co/hao369)
+本网页已经被uc屏障，如果想手机uc上使用代理，请使用以下镜像
+[https://x.co/hao369](https://x.co/hao369)
 
+[聚缘阁代理手机安卓版2017/3/27](https://github.com/ju99/9/raw/master/j327.apk)
 
 本站固定域名https://git.io/jyg10
+
