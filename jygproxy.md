@@ -20,7 +20,6 @@
 
 [https://x.co/hao369](https://x.co/hao369)
 
-[聚缘阁代理手机安卓版2017/3/27](https://github.com/ju99/9/raw/master/j327.apk)
 
 本站固定域名https://git.io/jyg10
 
