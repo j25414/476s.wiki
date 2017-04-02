@@ -17,6 +17,12 @@
 
 [三退入口](http://tz88.ha78.cf/8/tui)
 
+***
+**◆加密https入口◆**
+
+[动态网](https://re22.sz88.ml/tz/564)
+
+[动态网手机版](https://re22.sz88.ml/tz/1/69)
 
 
 
