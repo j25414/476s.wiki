@@ -13,6 +13,9 @@
 
 [翻墙入口](http://tz88.ha78.cf/558/66)
 
+[翻墙入口](http://tz99.dw43.tk/sj/65558)
+
+
 [翻墙入口](http:/tz88.ha78.cf/353/dtw)
 
 [翻墙入口](https://99qa.dw43.tk/sj/6554)
