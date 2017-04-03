@@ -15,7 +15,7 @@
 
 [翻墙入口](http://tz88.ha78.cf/5228/66)
 
-[翻墙入口](http://654e.jdao.tk/sj/3558)
+[翻墙入口](https://654e.jdao.tk/sj/3558)
 
 
 [翻墙入口](http:/tz88.ha78.cf/32253/dtw)
