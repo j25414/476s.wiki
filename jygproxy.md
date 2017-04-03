@@ -20,7 +20,7 @@
 
 [翻墙入口](http:/tz88.ha78.cf/32253/dtw)
 
-[翻墙入口](https://654e.jdao.tk/sj/354)
+[翻墙入口](http://tz88.9947.ml/sj/698)
 
 
 [三退入口](http://tz88.ha78.cf/8/22tui)
