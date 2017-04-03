@@ -13,24 +13,24 @@
 
 **◆高速http入口◆**
 
-[翻墙入口](http://tz88.ha78.cf/558/66)
+[翻墙入口](http://tz88.ha78.cf/5228/66)
 
 [翻墙入口](http://654e.jdao.tk/sj/3558)
 
 
-[翻墙入口](http:/tz88.ha78.cf/353/dtw)
+[翻墙入口](http:/tz88.ha78.cf/32253/dtw)
 
 [翻墙入口](https://654e.jdao.tk/sj/354)
 
 
-[三退入口](http://tz88.ha78.cf/8/tui)
+[三退入口](http://tz88.ha78.cf/8/22tui)
 
 ***
 **◆加密https入口◆**
 
-[动态网](https://re22.sz88.ml/tz/564)
+[动态网](https://re22.sz88.ml/tz/52264)
 
-[动态网手机版](https://re22.sz88.ml/tz/1/69)
+[动态网手机版](https://re22.sz88.ml/tz/1/2269)
 
 
 
