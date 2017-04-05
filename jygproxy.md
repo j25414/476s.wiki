@@ -21,7 +21,7 @@
 [翻墙入口](http:/tz88.ha78.cf/368)
 
 
-[翻墙入口](https://47.zyd9.ml/abc)
+[翻墙入口](http://tt55.tcc7.ml/abc)
 
 
 [三退入口](http://tz88.ha78.cf/8/987)
