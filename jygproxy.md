@@ -25,9 +25,9 @@
 
 [三退入口](http://tz88.ha78.cf/8/987)
 
-[SSL入口](https://369.tcc7.ml/abc)
+[SSL入口](http://369.tcc7.ml/abc)
 
-[SSL入口](https://369.tcc7.ml/abc/1)
+[SSL入口](http://369.tcc7.ml/abc/1)
 
 
 
