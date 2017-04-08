@@ -23,10 +23,6 @@
 
 [无界网络](http:/jt8.fei99.ml/2)
 
-[海外禁歌](http://ju14.9958.cf/t-22-27)
-
-
-
 [三退入口](http://tz88.ha78.cf/8/987)
 
 [SSL入口](http://369.tcc7.ml/abc)
