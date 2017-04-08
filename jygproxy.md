@@ -18,16 +18,11 @@
 [翻墙入口](http://tz88.ha78.cf/599)
 
 
-[翻墙入口](http:/sj99.r4ee.ml/)
+[自由之门](http:/sj99.r4ee.ml/)  |[无界网络](http:/jt8.fei99.ml/2)
 
+[三退入口](http://tz88.ha78.cf/8/987)  |[明慧网](http:/jt8.fei99.ml/3)
 
-[无界网络](http:/jt8.fei99.ml/2)
-
-[三退入口](http://tz88.ha78.cf/8/987)
-
-[SSL入口](http://369.tcc7.ml/abc)
-
-[SSL入口](http://369.tcc7.ml/abc/1)
+[SSL入口](http://369.tcc7.ml/abc/1)  |[SSL入口](http://369.tcc7.ml/abc)
 
 
 
