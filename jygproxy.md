@@ -18,7 +18,7 @@
 [翻墙入口](http://tz88.ha78.cf/599)
 
 
-[翻墙入口](http:/tz88.ha78.cf/368)
+[翻墙入口](http:/sj99.r4ee.ml/)
 
 
 [无界网络](http:/jt8.fei99.ml/2)
