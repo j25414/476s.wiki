@@ -9,7 +9,7 @@
 
 全天24小时维护，更新。。。
 
-
+[聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
 
 --------------------------------------
 
@@ -19,7 +19,7 @@
 
 [三退入口](http://tz88.ha78.cf/8/987)  |[明慧网](http:/jt8.fei99.ml/3)
 
-[大纪元](http://tz88.ha78.cf/7) |[新唐人](http://tz88.ha78.cf/5) 
+[大纪元](http://tz88.ha78.cf/7) |[新唐人](http://tz88.ha78.cf/5/) 
 
 [SSL手机版](http://369.tcc7.ml/abc/1)  |[SSL入口](http://369.tcc7.ml/abc)
 
