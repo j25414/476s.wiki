@@ -30,7 +30,11 @@
 
  [九评共产党](http://jhao.9958.cf/home/t-22-1)  |[海外禁歌](http://jhao.9958.cf/home/t-22-27)
 
+ [天下奇书](http://jhao.9958.cf/home/t-13-48)  |[江泽民卖国](http://jhao.9958.cf/home/t-22-13)
 
+
+
+ [六四视频](http://jhao.9958.cf/home/t-22-28)  |[风雨天地行](http://jhao.9958.cf/home/t-22-2)
 
 ***
 
