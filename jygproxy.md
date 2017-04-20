@@ -15,11 +15,11 @@
 
 **◆高速入口◆**
 
- [自由之门](http:/sj99.r4ee.ml/)  |[手机版](http:/jt8.fei99.ml/1)
+ [自由之门](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1)
 
-[三退入口](http://tz88.ha78.cf/8/987)  |[明慧网](http:/jt8.fei99.ml/3)
+[三退入口](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3)
 
-[大纪元](http://tz88.ha78.cf/7) |[新唐人](http://tz88.ha78.cf/5/) 
+[大纪元](http://jp99.jyg8.tk/7) |[新唐人](http://jp99.jyg8.tk/5/) 
 
 [SSL手机版](http://369.tcc7.ml/abc/1)  |[SSL入口](http://369.tcc7.ml/abc)
 
