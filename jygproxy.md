@@ -7,7 +7,6 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-全天24小时维护，更新。。。
 
 [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
 
@@ -21,7 +20,6 @@
 
 [大纪元](http://jp99.jyg8.tk/7) |[新唐人](http://jp99.jyg8.tk/5/) 
 
-[SSL手机版](http://369.tcc7.ml/abc/1)  |[SSL入口](http://369.tcc7.ml/abc)
 
  [聚缘阁视频网](http://jhao.9958.cf/tv)
 
