@@ -14,14 +14,14 @@
 
 **◆高速入口◆**
 
- [自由之门](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1)
+ [动态网](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1)
 
-[三退入口](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3)
+[退党网](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3)
 
 [大纪元](http://jp99.jyg8.tk/7) |[新唐人](http://jp99.jyg8.tk/5/) 
 
 
- [聚缘阁视频网](http://jhao.9958.cf/tv)
+[聚缘阁](http://jhao.9958.cf) | [聚缘阁视频网](http://jhao.9958.cf/tv)
 
 
 
