@@ -21,20 +21,20 @@
 [大纪元](http://jp99.jyg8.tk/7) |[新唐人](http://jp99.jyg8.tk/5/) 
 
 
-[聚缘阁](http://jhao.9958.cf/home) | [聚缘阁视频网](http://jhao.9958.cf/tv)
+[聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
 
 
 
 ***
 **聚缘阁**
 
- [海外禁歌](http://jhao.9958.cf/home/t-22-27)|[九评共产党](http://jhao.9958.cf/home/t-22-1) 
+ [海外禁歌](http://jhao.36mh.gq/home/t-22-27)|[九评共产党](http://jhao.36mh.gq/home/t-22-1) 
 
- [天下奇书](http://jhao.9958.cf/home/t-13-48)  |[江泽民卖国](http://jhao.9958.cf/home/t-22-13)
+ [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/home/t-22-13)
 
 
 
- [六四视频](http://jhao.9958.cf/home/t-22-28)  |[风雨天地行](http://jhao.9958.cf/home/t-22-2)
+ [六四视频](http://jhao.36mh.gq/home/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/home/t-22-2)
 
 ***
 
