@@ -14,11 +14,11 @@
 
 **◆高速入口◆**
 
- [动态网](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1)
+ [动态网](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1/455)
 
-[退党网](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3)
+[退党网](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3/kk)
 
-[大纪元](http://jp99.jyg8.tk/7) |[新唐人](http://jp99.jyg8.tk/5) 
+[大纪元](http://jp99.jyg8.tk/7/4) |[新唐人](http://jp99.jyg8.tk/5) 
 
 
 [聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
