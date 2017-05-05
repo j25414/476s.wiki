@@ -14,7 +14,7 @@
 
 **◆高速入口◆**
 
- [动态网](http://jp99.jyg8.tk/)  |[手机版](http://jp99.jyg8.tk/1/455)
+ [动态网](http://jp99.jyg8.tk/6854/dtw)  |[手机版](http://jp99.jyg8.tk/1/455)
 
 [退党网](http://jp99.jyg8.tk/8/987)  |[明慧网](http://jp99.jyg8.tk/3/kk)
 
