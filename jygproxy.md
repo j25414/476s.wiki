@@ -13,37 +13,4 @@
 
 --------------------------------------
 
-**◆高速入口◆**
-
- [动态网](http://tz88.yuan1.cf/254/)  |[手机版](http://tz88.yuan1.cf/1/98a)
-
-[退党网](http://tz88.yuan1.cf/8/76t)  |[明慧网](http://tz88.yuan1.cf/3/54u)
-
-[大纪元](http://tz88.yuan1.cf/7/487b) |[新唐人](http://tz88.yuan1.cf/5/5873) 
-
-
-[聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
-
-
-
-***
-**聚缘阁**
-
- [海外禁歌](http://jhao.36mh.gq/home/t-22-27)|[九评共产党](http://jhao.36mh.gq/home/t-22-1) 
-
- [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/home/t-22-13)
-
-
-
- [六四视频](http://jhao.36mh.gq/home/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/home/t-22-2)
-
-***
-
-本网页已经被uc屏障，如果想手机uc上使用代理，请使用以下镜像
-
-[https://x.co/hao369](https://x.co/hao369)
-
-
-本站固定域名https://git.io/jyg10
-
-
+### [翻墙入口](https://github.com/hao369/a/wiki/jyg)
