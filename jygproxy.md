@@ -15,11 +15,11 @@
 
 **◆高速入口◆**
 
- [动态网](http://tz88.yuan1.cf/)  |[手机版](http://tz88.yuan1.cf/1/455)
+ [动态网](http://tz88.yuan1.cf/254/)  |[手机版](http://tz88.yuan1.cf/1/98a)
 
-[退党网](http://tz88.yuan1.cf/8/9443e4487)  |[明慧网](http://tz88.yuan1.cf/3/)
+[退党网](http://tz88.yuan1.cf/8/76t)  |[明慧网](http://tz88.yuan1.cf/3/54u)
 
-[大纪元](http://tz88.yuan1.cf/7/447544444rr) |[新唐人](http://tz88.yuan1.cf/5/58666e3) 
+[大纪元](http://tz88.yuan1.cf/7/487b) |[新唐人](http://tz88.yuan1.cf/5/5873) 
 
 
 [聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
