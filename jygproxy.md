@@ -15,9 +15,9 @@
 
 **◆高速入口◆**
 
- [动态网](http://tz88.yuan1.cf/6968/baidu.com)  |[手机版](http://tz88.yuan1.cf/1/455)
+ [动态网](http://tz88.yuan1.cf/)  |[手机版](http://tz88.yuan1.cf/1/455)
 
-[退党网](http://tz88.yuan1.cf/8/9443e4487)  |[明慧网](http://tz88.yuan1.cf/3/44444444kk)
+[退党网](http://tz88.yuan1.cf/8/9443e4487)  |[明慧网](http://tz88.yuan1.cf/3/)
 
 [大纪元](http://tz88.yuan1.cf/7/447544444rr) |[新唐人](http://tz88.yuan1.cf/5/58666e3) 
 
