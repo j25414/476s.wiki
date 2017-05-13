@@ -21,14 +21,14 @@
 [大纪元](https://ie99.rtyv.tk/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
 
 
-[聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
+[聚缘阁](http://jhao.36mh.gq/blog) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
 
 
 
 ***
 **聚缘阁**
 
- [海外禁歌](http://jhao.36mh.gq/home/t-22-27)|[九评共产党](http://jhao.36mh.gq/home/t-22-1) 
+ [海外禁歌](http://jhao.36mh.gq/blog/t-22-27)|[九评共产党](http://jhao.36mh.gq/blog/t-22-1) 
 
  [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/home/t-22-13)
 
