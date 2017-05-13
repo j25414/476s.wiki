@@ -7,7 +7,7 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-# 【视频】】513特别节目-庆祝法轮功传世25周年](http://jhao.36mh.gq/blog/t-2-78)
+# [【视频】513特别节目-庆祝法轮功传世25周年](http://jhao.36mh.gq/blog/t-2-78)
 
 [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
 
