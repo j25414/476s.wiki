@@ -17,9 +17,9 @@
 
  [动态网](https://ie99.rtyv.tk/488)  |[手机版](https://ie99.rtyv.tk/1/3841)
 
-[退党网](https://ie99.rtyv.tk/8/946999487)  |[明慧网](https://ie99.rtyv.tk/3/4u254hk)
+[退党网](https://ie99.rtyv.tk/8/946999487)  |[明慧网](http://hao123.nvcd.ml/3/4u254hk)
 
-[大纪元](https://ie99.rtyv.tk/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
+[大纪元](http://hao123.nvcd.ml/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
 
 
 [聚缘阁](http://jhao.36mh.gq/blog) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
