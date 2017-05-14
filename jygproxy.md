@@ -22,6 +22,9 @@
 [大纪元](http://hao123.nvcd.ml/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
 
 
+[看中国](https://ie99.rtyv.tk/11)  |[希望之星](https://ie99.rtyv.tk/9/3841)
+
+
 [聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
 
 
