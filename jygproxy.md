@@ -7,7 +7,7 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-# [【视频】513特别节目-庆祝法轮功传世25周年](http://jhao.36mh.gq/blog/t-2-78)
+# [【视频】513特别节目-庆祝法轮功传世25周年](http://jhao.36mh.gq/blog9/t-2-78)
 
 [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
 
@@ -22,20 +22,20 @@
 [大纪元](http://hao123.nvcd.ml/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
 
 
-[聚缘阁](http://jhao.36mh.gq/blog) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
+[聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
 
 
 
 ***
 **聚缘阁**
 
- [海外禁歌](http://jhao.36mh.gq/blog/t-22-27)|[九评共产党](http://jhao.36mh.gq/blog/t-22-1) 
+ [海外禁歌](http://jhao.36mh.gq/blog9/t-22-27)|[九评共产党](http://jhao.36mh.gq/blog9/t-22-1) 
 
- [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/home/t-22-13)
+ [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/blog9/t-22-13)
 
 
 
- [六四视频](http://jhao.36mh.gq/home/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/home/t-22-2)
+ [六四视频](http://jhao.36mh.gq/blog9/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/blog9/t-22-2)
 
 ***
 
