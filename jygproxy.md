@@ -18,11 +18,11 @@
 
 **◆高速入口◆**
 
- [动态网](https://ie99.rtyv.tk/488)  |[手机版](https://ie99.rtyv.tk/1/3841)
+ [动态网](https://ie99.rtyv.tk/4828)  |[手机版](https://ie99.rtyv.tk/1/38241)
 
-[退党网](https://ie99.rtyv.tk/8/946999487)  |[明慧网](http://hao123.nvcd.ml/3/4u254hk)
+[退党网](https://ie99.rtyv.tk/8/94299487)  |[明慧网](https://ie99.rtyv.tk/3/42u254hk)
 
-[大纪元](http://hao123.nvcd.ml/7/448657r) |[新唐人](https://ie99.rtyv.tk/5/586kkje3) 
+[大纪元](https://ie99.rtyv.tk/7/42657r) |[新唐人](https://ie99.rtyv.tk/5/582je3) 
 
 
 [看中国](https://ie99.rtyv.tk/11)  |[希望之星](https://ie99.rtyv.tk/9/3841)
