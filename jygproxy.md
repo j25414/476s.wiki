@@ -18,14 +18,14 @@
 
 **◆高速入口◆**
 
- [动态网](https://ie99.rtyv.tk/4828)  |[手机版](https://ie99.rtyv.tk/1/38241)
+ [动态网](http://vcd2.haojg.info/4828)  |[手机版](http://vcd2.haojg.info/1/38241)
 
-[退党网](https://ie99.rtyv.tk/8/94299487)  |[明慧网](https://ie99.rtyv.tk/3/42u254hk)
+[退党网](http://vcd2.haojg.info/8/94299487)  |[明慧网](http://vcd2.haojg.info/3/42u254hk)
 
-[大纪元](https://ie99.rtyv.tk/7/42657r) |[新唐人](https://ie99.rtyv.tk/5/582je3) 
+[大纪元](http://vcd2.haojg.info/7/42657r) |[新唐人](http://vcd2.haojg.info/5/582je3) 
 
 
-[看中国](https://ie99.rtyv.tk/11)  |[希望之星](https://ie99.rtyv.tk/9/3841)
+[看中国](http://vcd2.haojg.info/11)  |[希望之星](http://vcd2.haojg.info/9/3841)
 
 
 [聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
