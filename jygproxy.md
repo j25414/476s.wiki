@@ -1,4 +1,5 @@
-##  聚缘阁代理论坛即将恢复对外提供服务，敬请关注！
+## [代理论坛](http://jyg.vkfr4.cf/bbs/)
+
 
 ## [翻墙入口](https://github.com/ju99/e/wiki)
 
