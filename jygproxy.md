@@ -1,4 +1,4 @@
-## [代理论坛](http://jyg.vkfr4.cf/bbs/)
+## 请来信索取聚缘阁代理论坛网址，来信请寄juyuange@gmail.com
 
 
 ## [翻墙入口](https://github.com/ju99/e/wiki)
