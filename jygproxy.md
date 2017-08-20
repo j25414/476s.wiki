@@ -3,21 +3,21 @@
 
 ## [翻墙入口](https://github.com/ju99/e/wiki)
 
-## [动态网](http://dt88.zmfe0.gq)
+## [动态网](http://jt99.udgl2.ga)
 
-## [无界网](http://dt88.zmfe0.gq/2)
+## [无界网](http://jt99.udgl2.ga/2)
 
-## [新唐人](http://dt88.zmfe0.gq/5)
+## [新唐人](http://jt99.udgl2.ga/5)
 
-## [退党网](http://dt88.zmfe0.gq/8)
+## [退党网](http://jt99.udgl2.ga/8)
 
-## [看中国](http://dt88.zmfe0.gq/11)
+## [看中国](http://jt99.udgl2.ga/11)
 
-## [希望之声](http://dt88.zmfe0.gq/9)
+## [希望之声](http://jt99.udgl2.ga/9)
 
-## [禁书网](http://dt88.zmfe0.gq/16)
+## [禁书网](http://jt99.udgl2.ga/16)
 
-## [大纪元](http://dt88.zmfe0.gq/7)
+## [大纪元](http://jt99.udgl2.ga/7)
 
 
 ***
