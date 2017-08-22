@@ -6,7 +6,7 @@
 ## [动态网](http://jyg.ifka3.cf/dtw/)
 
 
-## [动态网](https://jyg8.hkle6.tk/djy/)
+## [大纪元](https://jyg8.hkle6.tk/djy/)
 
 
 
